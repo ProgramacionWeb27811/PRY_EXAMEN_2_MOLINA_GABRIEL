@@ -13,11 +13,6 @@ var productos = [
         nombre: 'lechuga',
         precio: 1.25,
         categoria: 'verduras'
-    },
-     {
-        nombre: 'lechuga',
-        precio: 1.25,
-        categoria: 'verduras'
     }
 ];
 var btn_calcular_total = document.getElementById('btn_calcular_total');
